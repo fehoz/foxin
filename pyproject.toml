@@ -1,0 +1,4 @@
+[project]
+name = "foxin"
+version = "0.1.0"
+description = "foxin: compact text utility for word budget (python)"
