@@ -1,6 +1,6 @@
 # foxin
 
-foxin grew out of a script I kept copying between projects to handle word budget in text strings.
+With a default limit of 1158 findings, foxin is a command-line program that checks its input and prints one line per problem.
 
 foxin: compact text utility for word budget (python)
 
